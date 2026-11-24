@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\StudentManagementSystem\\StudentManagementSystem.csproj",
+      "projectUniqueName": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\StudentManagementSystem\\StudentManagementSystem.csproj",
       "projectName": "StudentManagementSystem",
-      "projectPath": "C:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\StudentManagementSystem\\StudentManagementSystem.csproj",
+      "projectPath": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\StudentManagementSystem\\StudentManagementSystem.csproj",
       "packagesPath": "C:\\Users\\Shobhna Rathore\\.nuget\\packages\\",
-      "outputPath": "C:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\StudentManagementSystem\\obj\\",
+      "outputPath": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\StudentManagementSystem\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -72,7 +72,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

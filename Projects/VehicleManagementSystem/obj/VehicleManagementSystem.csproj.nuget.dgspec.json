@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj": {}
+    "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj": {}
   },
   "projects": {
-    "c:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj": {
+    "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj",
+        "projectUniqueName": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj",
         "projectName": "VehicleManagementSystem",
-        "projectPath": "c:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj",
+        "projectPath": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\VehicleManagementSystem\\VehicleManagementSystem.csproj",
         "packagesPath": "C:\\Users\\Shobhna Rathore\\.nuget\\packages\\",
-        "outputPath": "c:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\VehicleManagementSystem\\obj\\",
+        "outputPath": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\VehicleManagementSystem\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -65,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

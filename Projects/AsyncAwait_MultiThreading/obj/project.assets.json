@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\AsyncAwait_MultiThreading\\AsyncAwait_MultiThreading.csproj",
+      "projectUniqueName": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\AsyncAwait_MultiThreading\\AsyncAwait_MultiThreading.csproj",
       "projectName": "AsyncAwait_MultiThreading",
-      "projectPath": "C:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\AsyncAwait_MultiThreading\\AsyncAwait_MultiThreading.csproj",
+      "projectPath": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\AsyncAwait_MultiThreading\\AsyncAwait_MultiThreading.csproj",
       "packagesPath": "C:\\Users\\Shobhna Rathore\\.nuget\\packages\\",
-      "outputPath": "C:\\Kuldeep\\C#\\OOPS\\CSharp-OOP-Practice\\Projects\\AsyncAwait_MultiThreading\\obj\\",
+      "outputPath": "C:\\Kuldeep\\C#\\OOPS\\dotnet-interview-prep\\Projects\\AsyncAwait_MultiThreading\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

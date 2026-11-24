@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankAccountManagementSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d06785a306ec585f8c9491dc53ce4389d83fb93d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07455c8fd7980a7988f2c95b2d18ffbe491767de")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankAccountManagementSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankAccountManagementSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
