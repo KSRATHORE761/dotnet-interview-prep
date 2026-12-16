@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AsyncAwait_MultiThreading")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07455c8fd7980a7988f2c95b2d18ffbe491767de")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f90b53c4c52dced14ec5aa6dab9151943cde60c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("AsyncAwait_MultiThreading")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AsyncAwait_MultiThreading")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
